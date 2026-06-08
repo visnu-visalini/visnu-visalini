@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/visnu-visalini/visnu_visalini/main/portfolio poster.png" />
+</p>
 <h1 align="center">Hi 👋, I'm VISNU VISALINI K K</h1>
 <h3 align="center">AI Engineer | Full Stack Developer | Agentic AI Enthusiast</h3>
 
