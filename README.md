@@ -1,8 +1,8 @@
-<h1 align="center">Hi 👋, I'm Visnu</h1>
+<h1 align="center">Hi 👋, I'm VISNU VISALINI K K</h1>
 <h3 align="center">AI Engineer | Full Stack Developer | Agentic AI Enthusiast</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=25&pause=1000&color=00F7FF&center=true&vCenter=true&width=600&lines=Building+AI+Projects;Learning+Agentic+AI;Full+Stack+Developer;Hackathon+Enthusiast" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=25&pause=1000&color=00F7FF&center=true&vCenter=true&width=600&lines=Building+AI+Projects;Learning+Agentic+AI;Full+Stack+ with+AI+Developer;Problem+Solver;" />
 </p>
 
 ---
