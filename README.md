@@ -30,12 +30,18 @@
 ## 📊 GitHub Stats
 
 <p align="center">
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight" />
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight"/>
+<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=28&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Full+Stack+With+AI+Developer;Problem+Solver;Leadership+Driven;Building+AI+Solutions" />
 </p>
 
 ---
+
+
+## Typing animation
+
+<p align="center">
+<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=28&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Full+Stack+With+AI+Developer;Problem+Solver;Leadership+Driven;Building+AI+Solutions" />
+</p>
+
 
 ## 🔥 Contribution Streak
 
