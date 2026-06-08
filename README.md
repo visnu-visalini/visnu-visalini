@@ -5,7 +5,7 @@
 <h1 align="center">Hi 👋, I'm VISNU VISALINI K K</h1>
 
 <h3 align="center">
-🚀 Full Stack With AI Developer | 🤖 AI Engineer | 🌟 Problem Solver
+🚀 Full Stack With AI Developer | 🤖 ML Engineer | 🌟 Problem Solver
 </h3>
 
 <p align="center">
