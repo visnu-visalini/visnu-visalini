@@ -1,0 +1,57 @@
+<h1 align="center">Hi 👋, I'm Visnu</h1>
+<h3 align="center">AI Engineer | Full Stack Developer | Agentic AI Enthusiast</h3>
+
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=25&pause=1000&color=00F7FF&center=true&vCenter=true&width=600&lines=Building+AI+Projects;Learning+Agentic+AI;Full+Stack+Developer;Hackathon+Enthusiast" />
+</p>
+
+---
+
+## 🚀 About Me
+
+- 🔭 Working on Agentic AI Spam Detection System
+- 🌱 Learning LangChain & Ollama
+- 💡 Interested in AI Automation
+- ⚡ Love building real-world solutions
+
+---
+
+## 🛠️ Tech Stack
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=python,cpp,js,react,nodejs,mongodb,git,github,vscode,tensorflow" />
+</p>
+
+---
+
+## 📊 GitHub Stats
+
+<p align="center">
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight" />
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight"/>
+</p>
+
+---
+
+## 🔥 Contribution Streak
+
+<p align="center">
+<img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight"/>
+</p>
+
+---
+
+## 🌐 Connect With Me
+
+<p align="center">
+<a href="YOUR_LINKEDIN">
+<img src="https://skillicons.dev/icons?i=linkedin" />
+</a>
+</p>
+
+---
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Profile%20views&color=0e75b6&style=flat" />
+</p>
