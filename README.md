@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/visnu-visalini/visnu_visalini/main/portfolio poster.png" />
+  <img src="https://ibb.co/kgsyT9yP" />
 </p>
 
 <h1 align="center">Hi 👋, I'm VISNU VISALINI K K</h1>
