@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="visnu visalini github profile poster.png" />
+  <img src="" />
 </p>
 
 <h1 align="center">Hi 👋, I'm VISNU VISALINI K K</h1>
